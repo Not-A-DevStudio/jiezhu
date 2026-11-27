@@ -1,5 +1,5 @@
 ---
-title: "JPU 技术分享 #1：这次不是 Roadmap，我们真的做了 AI 边缘加速"
+title: "JPU 技术分享 #0：这次不是 Roadmap，我们真的做了 AI 边缘加速"
 author: "Not A DevStudio Team"
 date: "2026-11-27"
 tags: ["jpu", "edge-ai", "hardware", "jiezhu"]
